@@ -1,0 +1,12 @@
+../Core/Src/main.c:28:5:main	3
+../Core/Src/main.c:58:6:CAN1Init	2
+../Core/Src/main.c:83:6:CAN1Tx	2
+../Core/Src/main.c:101:6:CANFilterConfig	2
+../Core/Src/main.c:119:6:HAL_CAN_TxMailbox0CompleteCallback	1
+../Core/Src/main.c:125:6:HAL_CAN_TxMailbox1CompleteCallback	1
+../Core/Src/main.c:131:6:HAL_CAN_TxMailbox2CompleteCallback	1
+../Core/Src/main.c:137:6:HAL_CAN_RxFifo0MsgPendingCallback	2
+../Core/Src/main.c:150:6:HAL_CAN_ErrorCallback	1
+../Core/Src/main.c:156:6:UART2Init	2
+../Core/Src/main.c:170:6:systemClockConfigHSE	9
+../Core/Src/main.c:278:6:errorHandler	1

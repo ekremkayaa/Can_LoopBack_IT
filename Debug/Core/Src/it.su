@@ -1,0 +1,6 @@
+../Core/Src/it.c:21:6:SysTick_Handler	8	static
+../Core/Src/it.c:32:6:USART2_IRQHandler	8	static
+../Core/Src/it.c:48:6:CAN1_TX_IRQHandler	8	static
+../Core/Src/it.c:52:6:CAN1_RX0_IRQHandler	8	static
+../Core/Src/it.c:56:6:CAN1_RX1_IRQHandler	8	static
+../Core/Src/it.c:60:6:CAN1_SCE_IRQHandler	8	static
